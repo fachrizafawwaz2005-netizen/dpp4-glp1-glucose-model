@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it. (Add the Zenodo DOI here after the first release.)"
+title: "DPP4-GLP-1-glucose rho-Hill model: phase-plane, bifurcation and robustness analysis"
+authors:
+  - family-names: Fawwaz
+    given-names: Fachriza
+    affiliation: "Universitas Gadjah Mada"
+license: MIT
+keywords: [bifurcation, phase-plane, DPP4, GLP-1, sensitivity-analysis]
