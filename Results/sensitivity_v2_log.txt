@@ -1,0 +1,52 @@
+baseline: {'n_eq': 3, 'regime': 'bistable', 'W': 11.956483927286833, 'm': 1.396121105517505, 'n_crit': 2}
+         scheme    N  P_bistable  ci_lo  ci_hi  frac_monostable_low  frac_monostable_high  frac_monotone  frac_multi  median_W_given_bistable  P_bistable_OLD_method_same_samples  P_bistable_NEW_method_same_samples
+          lin50 8192      0.3055 0.2957 0.3156               0.3584                0.1941         0.1420         0.0                  13.0055                              0.3003                              0.3003
+          lin20 8192      0.6672 0.6570 0.6774               0.2211                0.1113         0.0004         0.0                  10.4203                                 NaN                                 NaN
+           log2 8192      0.2419 0.2328 0.2513               0.3854                0.1696         0.2031         0.0                  16.5839                                 NaN                                 NaN
+lin50_rho_fixed 8192      0.3348 0.3247 0.3451               0.3235                0.1997         0.1420         0.0                  11.0705                                 NaN                                 NaN
+{
+ "N_sobol": 2048,
+ "runs": 24576,
+ "frac_W_zero": 0.141845703125,
+ "sum_S1": 0.28806940396293046,
+ "audit_old_vs_new": {
+  "old_P": 0.30029296875,
+  "new_P": 0.30029296875,
+  "n_disagree": 0,
+  "frac_samples_with_Gmax_bound_gt_14": 0.873046875,
+  "frac_disagree_among_Gmax_gt_14": 0.0
+ }
+}
+param  KS_stat
+  rho    0.261
+   RG    0.197
+   KR    0.127
+ beta    0.073
+   KG    0.065
+   mu    0.032
+   kD    0.024
+   KL    0.018
+alpha    0.015
+delta    0.011
+param  PRCC_margin
+  rho        0.668
+ beta       -0.433
+   KR       -0.410
+alpha       -0.298
+   KL        0.279
+   kD        0.206
+   mu       -0.116
+delta        0.096
+   KG        0.068
+   RG       -0.044
+param  S1_W  S1_lo  S1_hi  ST_W  ST_lo  ST_hi
+alpha 0.022  0.009  0.051 0.227  0.124  0.318
+   KG 0.011  0.000  0.028 0.169  0.092  0.230
+delta 0.001 -0.006  0.008 0.090  0.026  0.157
+   kD 0.010 -0.000  0.025 0.108  0.062  0.140
+   RG 0.054  0.027  0.091 0.380  0.273  0.488
+   mu 0.002 -0.004  0.009 0.017  0.010  0.028
+ beta 0.060  0.029  0.128 0.271  0.163  0.451
+   KL 0.023  0.008  0.042 0.246  0.145  0.327
+  rho 0.000  0.000  0.000 0.000  0.000  0.000
+   KR 0.106  0.060  0.168 0.565  0.362  0.708

@@ -1,0 +1,12 @@
+symbol,latex,value,units,meaning,status,literature_source
+alpha,\alpha,1.0,time^-1 (dimensionless),Max. GLP-1 secretion rate (glucose-stimulated),EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+KG,K_G,1.0,dimensionless (G scale),Half-saturation of glucose-stimulated GLP-1 secretion,EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+delta,\delta,0.3,time^-1,Basal (DPP4-independent) GLP-1 loss rate,EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+kD,k_D,0.5,time^-1,DPP4-mediated GLP-1 degradation rate (target of inhibitors),EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+RG,R_G,1.0,time^-1 (G units),Constant glucose input (meal/basal appearance),EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+mu,\mu,0.4,time^-1,Insulin-independent glucose clearance rate,EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+beta,\beta,4.0,time^-1,Max. GLP-1-dependent glucose clearance (incretin effect),EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+KL,K_L,1.0,dimensionless (L scale),Half-saturation of GLP-1 effect on glucose clearance,EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+rho,\rho,8.0,time^-1 (G units),Max. glucose-dependent positive-feedback glucose production,EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+KR,K_R,2.0,dimensionless (G scale),Half-saturation of glucose positive feedback,EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"
+n,n,4.0,dimensionless,Hill coefficient (cooperativity) of glucose feedback,EXPLORATORY dimensionless (not calibrated),"none yet (to be anchored in literature review, Phase 5)"

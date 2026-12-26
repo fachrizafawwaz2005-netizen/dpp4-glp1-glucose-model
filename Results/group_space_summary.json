@@ -1,0 +1,43 @@
+{
+ "group_invariance_max_equilibrium_diff": 4.440892098500626e-16,
+ "n_eq": [
+  3,
+  3
+ ],
+ "sobol_sum_S1": 0.4500156557677468,
+ "frac_W_zero": 0.139892578125,
+ "inhibition_fate_among_bistable_lin20": {
+  "monostable_low": 0.8236370289059641,
+  "bistable": 0.17636297109403587
+ },
+ "n_bistable_lin20_baseline": 2733,
+ "herman_80pct_rows": [
+  {
+   "DPP4_share": 0.625,
+   "fold_L_low": 1.6508337388684324,
+   "high_state_eliminated": true
+  },
+  {
+   "DPP4_share": 0.7,
+   "fold_L_low": 1.8167748995202684,
+   "high_state_eliminated": true
+  },
+  {
+   "DPP4_share": 0.8,
+   "fold_L_low": 2.115338164678167,
+   "high_state_eliminated": true
+  },
+  {
+   "DPP4_share": 0.9,
+   "fold_L_low": 2.5675772438797284,
+   "high_state_eliminated": true
+  }
+ ],
+ "qssa_max_err_by_s": {
+  "0.05": 0.02890891565584308,
+  "0.06666666666666667": 0.035492476599428,
+  "0.1": 0.04644394530452178,
+  "0.3": 0.08396650916197945,
+  "1.0": 0.13494726587559502
+ }
+}

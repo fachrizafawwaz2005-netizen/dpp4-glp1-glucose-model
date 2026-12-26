@@ -1,0 +1,13 @@
+{
+ "fold": {
+  "d0_star_analytic": 0.07350000000000001,
+  "n_nonzero_beta_eq_below": 2,
+  "n_nonzero_beta_eq_above": 0,
+  "G_at_fold": 175.00000000000003,
+  "final_G_near-normal start": 100.000000000248,
+  "final_beta_near-normal start": 116.9999999995546,
+  "final_G_hyperglycaemic start": 587.5,
+  "final_beta_hyperglycaemic start": 1.2795938344563037e-21
+ },
+ "source_caveat": "parameters from Physiome CellML record flagged 'original unchecked version'"
+}

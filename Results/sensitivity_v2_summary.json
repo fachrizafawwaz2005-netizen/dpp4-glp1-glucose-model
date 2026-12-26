@@ -1,0 +1,13 @@
+{
+ "N_sobol": 2048,
+ "runs": 24576,
+ "frac_W_zero": 0.141845703125,
+ "sum_S1": 0.28806940396293046,
+ "audit_old_vs_new": {
+  "old_P": 0.30029296875,
+  "new_P": 0.30029296875,
+  "n_disagree": 0,
+  "frac_samples_with_Gmax_bound_gt_14": 0.873046875,
+  "frac_disagree_among_Gmax_gt_14": 0.0
+ }
+}

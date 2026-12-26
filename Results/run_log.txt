@@ -1,0 +1,48 @@
+   eq         L         G     trace       det             lambda1             lambda2     classification
+0  E1  0.484500  0.632920 -2.008431  1.397587 -1.004216+0.623810j -1.004216-0.623810j       Stable focus
+1  E2  0.779979  1.659455  1.254047 -1.347020 -0.692135+0.000000j  1.946182+0.000000j  Saddle (unstable)
+2  E3  0.969692  3.459387 -2.333074  1.405814 -1.166537+0.212144j -1.166537-0.212144j       Stable focus
+  fold  G_analytic  L_analytic  rho_analytic  rho_numeric_bisection_2D  rho_numeric_extended_system  abs_err_rho_extended  eq_count_below  eq_count_above
+0  SN1    2.338223    0.875549      6.603879                  6.603879                     6.603879          8.881784e-16               1               3
+1  SN2    0.810638    0.559636     18.560363                 18.560363                    18.560363          6.750156e-14               3               1
+{
+ "symbolic_checks": {
+  "max_abs_diff_Jacobian_analytic_vs_symbolic_vs_fd": 2.344399341325243e-09,
+  "max_rel_err_det_identity": 5.705548459518138e-14
+ },
+ "stability_branch_check": {
+  "n_points": 1143,
+  "n_mismatch_det_sign_vs_rho_prime": 0,
+  "n_mismatch_stable_vs_rho_prime": 0,
+  "max_trace_on_det_positive": -0.3063193082982987,
+  "min_trace_overall": -199.3129166801149,
+  "max_trace_overall": 1.5415711391931548,
+  "hopf_possible": false
+ },
+ "numeric_vs_analytic_branch": {
+  "n_points": 209,
+  "max_rho_residual": 6.750155989720952e-14,
+  "n_classification_mismatch": 0
+ },
+ "hysteresis": {
+  "jump_up_observed_rho": 18.600000000000016,
+  "jump_down_observed_rho": 6.599999999999724,
+  "step": 0.1,
+  "hold_time": 200
+ },
+ "kD_folds_at_rho8": [
+  0.24040647698796314,
+  1.0697947541334116
+ ],
+ "two_param": {
+  "kD_min": 0.05,
+  "kD_max": 2.7928093645484946,
+  "n": 279
+ },
+ "error_vs_rtol_loglog_slope": {
+  "RK45": 1.1721230079298848,
+  "DOP853": 0.8851751771766915
+ },
+ "stiffness_ratio_max_over_equilibria": 2.8118535086279564,
+ "basin_fraction_high_glucose_attractor_E3": 0.7368
+}

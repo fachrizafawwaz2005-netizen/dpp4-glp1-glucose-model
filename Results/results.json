@@ -1,0 +1,101 @@
+{
+  "symbolic_checks": {
+    "max_abs_diff_Jacobian_analytic_vs_symbolic_vs_fd": 2.344399341325243e-09,
+    "max_rel_err_det_identity": 5.705548459518138e-14
+  },
+  "n_equilibria_rho8": 3,
+  "fold_polynomial": "1062*G**7 + 944*G**6 + 32*G**5 - 50976*G**3 + 6208*G**2 + 21504*G + 5120",
+  "fold_polynomial_degree": 7,
+  "fold_G_roots_positive_real": [
+    0.8106382761319342,
+    2.3382228533367666
+  ],
+  "folds": [
+    {
+      "fold": "SN1",
+      "G_analytic": 2.3382228533367666,
+      "L_analytic": 0.8755492653072741,
+      "rho_analytic": 6.603878894482494,
+      "rho_numeric_bisection_2D": 6.603878885507584,
+      "rho_numeric_extended_system": 6.603878894482495,
+      "G_numeric_extended": 2.338222853332861,
+      "L_numeric_extended": 0.875549265306836,
+      "abs_err_rho_bisection": 8.97491059248523e-09,
+      "abs_err_rho_extended": 8.881784197001252e-16,
+      "abs_err_G_extended": 3.905764600631301e-12,
+      "abs_err_L_extended": 4.3809400551708677e-13,
+      "det_J_at_fold": 3.136375900598917e-15,
+      "trace_J_at_fold": -0.501758344992155,
+      "lambda_nonzero": -0.5017583449921487,
+      "lambda_zero": -6.328271240363392e-15,
+      "drho_dG_at_fold": 5.329070518200751e-15,
+      "d2rho_dG2": 3.786695849861132,
+      "eq_count_below": 1,
+      "eq_count_above": 3
+    },
+    {
+      "fold": "SN2",
+      "G_analytic": 0.8106382761319342,
+      "L_analytic": 0.5596357143899694,
+      "rho_analytic": 18.56036282176934,
+      "rho_numeric_bisection_2D": 18.560362845659256,
+      "rho_numeric_extended_system": 18.56036282176927,
+      "G_numeric_extended": 0.8106382761037576,
+      "L_numeric_extended": 0.5596357143792261,
+      "abs_err_rho_bisection": 2.3889917599717592e-08,
+      "abs_err_rho_extended": 6.750155989720952e-14,
+      "abs_err_G_extended": 2.8176572186566773e-11,
+      "abs_err_L_extended": 1.0743295142390252e-11,
+      "det_J_at_fold": 4.661884803515669e-15,
+      "trace_J_at_fold": -0.2917383133501843,
+      "lambda_nonzero": -0.2917383133501684,
+      "lambda_zero": -1.587618925213974e-14,
+      "drho_dG_at_fold": 2.5579538487363607e-13,
+      "d2rho_dG2": -290.0004512952137,
+      "eq_count_below": 3,
+      "eq_count_above": 1
+    }
+  ],
+  "stability_branch_check": {
+    "n_points": 1143,
+    "n_mismatch_det_sign_vs_rho_prime": 0,
+    "n_mismatch_stable_vs_rho_prime": 0,
+    "max_trace_on_det_positive": -0.3063193082982987,
+    "min_trace_overall": -199.3129166801149,
+    "max_trace_overall": 1.5415711391931548,
+    "hopf_possible": false
+  },
+  "numeric_vs_analytic_branch": {
+    "n_points": 209,
+    "max_rho_residual": 6.750155989720952e-14,
+    "n_classification_mismatch": 0
+  },
+  "hysteresis": {
+    "jump_up_observed_rho": 18.600000000000016,
+    "jump_down_observed_rho": 6.599999999999724,
+    "step": 0.1,
+    "hold_time": 200
+  },
+  "basin_fraction_high_glucose_attractor_E3": 0.7368,
+  "kD_folds_at_rho8": [
+    0.24040647698796314,
+    1.0697947541334116
+  ],
+  "two_param": {
+    "kD_min": 0.05,
+    "kD_max": 2.7928093645484946,
+    "n": 279
+  },
+  "E1_exact": {
+    "L": 0.4845000485351169,
+    "G": 0.6329197638849792,
+    "L_dop853_tight_T100": 0.4845000485351577,
+    "G_dop853_tight_T100": 0.6329197638849526
+  },
+  "error_vs_rtol_loglog_slope": {
+    "RK45": 1.1721230079298848,
+    "DOP853": 0.8851751771766915
+  },
+  "stiffness_ratio_max_over_equilibria": 2.8118535086279564,
+  "solver_justification": "System is non-stiff at all equilibria (max |lambda| ratio 2.81); explicit Dormand-Prince RK45 is the default, DOP853 (8th order) provides the high-accuracy reference, and implicit BDF/Radau/LSODA agree to <1e-8 at rtol=1e-8, atol=1e-10."
+}

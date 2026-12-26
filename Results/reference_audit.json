@@ -1,0 +1,22 @@
+{
+ "n": 32,
+ "unique_keys": 32,
+ "unique_dois": 32,
+ "n_recent": 16,
+ "frac_recent": 0.5,
+ "n_level_A": 32,
+ "problems": [],
+ "cited_not_in_bib": [],
+ "in_bib_not_cited": [],
+ "bib_vs_table_mismatch": [],
+ "entries_with_et_al": [
+  "Herman2006",
+  "Salentin2015",
+  "Adasme2021",
+  "Sun2022",
+  "Kim2023",
+  "SantosMartins2025",
+  "Vittorio2024"
+ ],
+ "entries_without_volume": []
+}

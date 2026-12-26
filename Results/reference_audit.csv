@@ -1,0 +1,33 @@
+key,year,doi,doi_syntax_ok,missing_fields,recent,verification_level,supports
+Hansen1999,1999,10.1210/en.140.11.5356,True,,False,A: fully verified,"Model: kD as dominant GLP-1 sink; time-scale of GLP-1 (A1, parameter table)"
+Vilsboll2003,2003,10.1210/jc.2002-021053,True,,False,A: fully verified,Parameter evidence for delta+kD (derived k_el = CL/V); justification that kD need not be altered in T2D
+Herman2006,2006,10.1210/jc.2006-1009,True,,False,A: fully verified,Parameter evidence for DPP4 share kD/(delta+kD) >= ~0.62; therapeutic reading of kD
+Deacon2004,2004,10.1055/s-2004-826160,True,,False,A: fully verified,"Background on DPP4 action (Introduction, A1)"
+Balazki2020,2020,10.1002/psp4.12520,True,,False,A: fully verified,Comparison model (Q7); source of mechanistic parameter ranges to import
+Pacini2022,2022,10.3390/biomedicines10051060,True,,True,A: fully verified,"Related Work; novelty positioning (Q1, Q7)"
+LopezPalau2020,2020,10.1038/s41598-020-69629-0,True,,False,A: fully verified,Related Work (high-dimensional comparison)
+AlTuwairqi2026,2026,10.3846/mma.2026.24231,True,,True,A: fully verified,Related Work; closest recent low-dimensional GLP-1 ODE model
+Iwanaga2022,2022,10.18174/sesmo.18155,True,,True,A: fully verified,Methods: sensitivity analysis (Q6)
+Herman2017,2017,10.21105/joss.00097,True,,False,A: fully verified,Methods: software citation
+GBD2023,2023,10.1016/S0140-6736(23)01301-6,True,,True,A: fully verified,Introduction: burden
+Hu2021,2021,10.3389/fendo.2021.641713,True,,False,A: fully verified,Parameter evidence for mu (insulin-independent clearance) and glucose time-scale
+Bergman2021,2021,10.3389/fendo.2020.583016,True,,False,A: fully verified,Related Work: classical glucose models
+Schake2025,2025,10.1093/nar/gkaf361,True,,True,A: fully verified,Docking module methods (supplementary)
+Salentin2015,2015,10.1093/nar/gkv315,True,,False,A: fully verified,Docking module methods (supplementary)
+Adasme2021,2021,10.1093/nar/gkab294,True,,False,A: fully verified,Docking module methods (supplementary)
+Deacon2020,2020,10.1038/s41574-020-0399-8,True,,False,A: fully verified,Introduction: DPP4 inhibition as therapy; therapeutic reading of kD
+Sun2022,2022,10.1016/j.diabres.2021.109119,True,,True,A: fully verified,Introduction: burden
+Kim2023,2023,10.1093/nar/gkac956,True,,True,A: fully verified,Docking module: ligand source (supplementary)
+SantosMartins2025,2025,10.1021/acs.jcim.5c02271,True,,True,A: fully verified,Docking module methods (supplementary)
+Hossain2024,2024,10.3390/pharmaceutics16040483,True,,True,A: fully verified,Related Work: herbal DPP4 screening; same pocket residues as our PLIP results
+Cao2022,2022,10.1111/jfbc.13686,True,,True,A: fully verified,Related Work: docking followed by experimental testing (curcumin)
+WuAn2024,2024,10.1016/j.xphs.2023.09.006,True,,True,A: fully verified,Comparison model (Q7)
+Topp2000,2000,10.1006/jtbi.2000.2150,True,,False,A: fully verified,Related Work + Introduction: bistability/bifurcation view of diabetes (supports our rho-bifurcation framing)
+Bosch2022,2022,10.1002/psp4.12752,True,,True,A: fully verified,Comparison model (Q7)
+Vittorio2024,2024,10.1016/j.csbj.2024.05.024,True,,True,A: fully verified,Discussion: limits of docking scores
+Rzesikowska2023,2023,10.1039/D2CP04671G,True,,True,A: fully verified,Discussion: docking scores are not affinities
+Bayanati2024,2024,10.5812/ijpr-151581,True,,True,A: fully verified,Introduction/Related Work; second source for GLP-1 half-life
+Trott2010,2010,10.1002/jcc.21334,True,,False,A: fully verified,Docking module methods (supplementary)
+Drucker2006,2006,10.1016/j.cmet.2006.01.004,True,,False,A: fully verified,Introduction: incretin biology
+He2010,2010,10.1111/j.1365-2125.2010.03652.x,True,,False,A: fully verified,Q5: source of the digitised GLP-1 curves (Fig. 2B); Sec. 5.4; Related Work
+Quiroga2025,2025,10.2174/0109298673334469241017053508,True,,True,A: fully verified,Discussion: limits of docking scores
