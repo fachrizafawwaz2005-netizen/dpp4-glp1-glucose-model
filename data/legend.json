@@ -1,0 +1,22 @@
+{
+ "source": {
+  "citation": "He YL, Valencia J, Zhang Y, Schwartz SL, Ligueros-Saylan M, Foley J, Dole WP. Br J Clin Pharmacol 2010;70(1):34-42",
+  "doi": "10.1111/j.1365-2125.2010.03652.x",
+  "pmcid": "PMC2909805",
+  "verified_by_assistant": ["title/authors/journal/year/DOI", "randomised double-blind crossover; 48 randomised; vildagliptin 100 mg before breakfast or before dinner for 28 days",
+     "n=38 per active regimen, placebo run-in n=40 (Table 3) / n=45 (Fig. 3 legend)", "DPP-4 inhibition >80% for 15.5 h post-dose; active GLP-1 increased vs placebo",
+     "glucose AUE(0,24h) mg/dl*h: run-in 5540+-264, morning 5136+-271, evening 4870+-241 (Table 3)", "Fig. 3 shows mean glucose, insulin, glucagon profiles (A,B,C) for the same three conditions"]
+ },
+ "mapping_supplied_by_user_NOT_YET_CONFIRMED_BY_ASSISTANT": {
+  "figure": "Figure 2B (active GLP-1)",
+  "open_circle": "placebo run-in",
+  "filled_triangle": "morning vildagliptin 100 mg",
+  "open_triangle": "evening vildagliptin 100 mg",
+  "published_GLP1_AUE_0_24h_pmol_h_per_L": {"morning": [187, 12], "evening": [196, 14], "note": "mean, SEM (SEM assumed); supplied by user, confirm against the paper before use"}
+ },
+ "files": {
+  "circle": "he2010_glp1_circle_clean.csv",
+  "triangle_filled": "GLP1_triangle_filled(1).csv",
+  "triangle_open": "GLP1_triangle_open.csv"
+ }
+}
